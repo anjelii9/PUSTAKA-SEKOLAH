@@ -12,9 +12,9 @@ Aplikasi web Laravel + MySQL bergaya bookstore modern untuk mengelola peminjaman
 
 ## Screenshot
 
-![Beranda Bookstore](./screenshots/beranda.png)
-![Dashboard Admin](./screenshots/dashboard-admin.png)
-![Dashboard Siswa](./screenshots/dashboard-siswa.png)
+![Beranda Bookstore](./beranda.png)
+![Dashboard Admin](./dashboard-admin.png)
+![Dashboard Siswa](./dashboard-siswa.png)
 
 ## Fitur
 

@@ -103,5 +103,6 @@ Kolom `cover` buku dan `image` kategori sengaja dibiarkan kosong di seeder. Uplo
 
 ## Portofolio Lengkap
 
-Lihat detail lengkap project ini di [Edusoft Portfolio](??)
+Lihat portofolio lengkap saya 
+di [Edusoft Portfolio](https://buktikarya.id/contributors/anjeli-afifah-darajati)
 
